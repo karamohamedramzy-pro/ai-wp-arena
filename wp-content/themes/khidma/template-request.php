@@ -1,0 +1,5 @@
+<?php
+/* Template Name: طلب خدمة — خِدمة */
+get_header(); ?>
+<main id="main-content"><section class="page-hero"><div class="container"><span class="eyebrow"><?php esc_html_e('نبدأ من احتياجك', 'khidma'); ?></span><h1><?php the_title(); ?></h1><p><?php esc_html_e('شاركنا بعض التفاصيل لنفهم مشروعك ونجهز لك الخطوة التالية. لا يوجد أي دفع إلكتروني.', 'khidma'); ?></p></div></section><section class="section"><div class="container request-layout"><aside class="request-aside"><h2><?php esc_html_e('ماذا يحدث بعد الإرسال؟', 'khidma'); ?></h2><ol><li><?php esc_html_e('نراجع تفاصيل طلبك المحفوظة بأمان.', 'khidma'); ?></li><li><?php esc_html_e('يمكنك متابعة إرسال ملخص الطلب إلى WhatsApp.', 'khidma'); ?></li><li><?php esc_html_e('يتواصل معك فريقنا لمناقشة التفاصيل.', 'khidma'); ?></li></ol><p><?php esc_html_e('حقول النموذج الآمنة تُدار من Elementor Pro Forms.', 'khidma'); ?></p></aside><div class="request-form-card"><?php while (have_posts()) : the_post(); the_content(); endwhile; ?></div></div></section></main>
+<?php get_footer(); ?>
